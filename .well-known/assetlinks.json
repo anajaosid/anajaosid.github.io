@@ -11,5 +11,17 @@
         "57:B4:16:C2:6C:B8:9C:CA:FB:E4:99:1E:16:30:89:93:E0:C4:4A:B5:EA:F1:5B:0A:CF:6C:BA:DB:B2:89:BB:BE"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sidanajaoluna.twa",
+      "sha256_cert_fingerprints": [
+        "3A:A3:42:66:6B:02:0B:5F:07:23:2F:BA:60:FD:7F:20:A8:F4:01:87:D1:C7:8A:BD:3F:E3:BC:1B:37:8F:BE:FF"
+      ]
+    }
   }
 ]
