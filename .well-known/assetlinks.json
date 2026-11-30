@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.anajaosid.twa",
+      "sha256_cert_fingerprints": [
+        "57:B4:16:C2:6C:B8:9C:CA:FB:E4:99:1E:16:30:89:93:E0:C4:4A:B5:EA:F1:5B:0A:CF:6C:BA:DB:B2:89:BB:BE"
+      ]
+    }
+  }
+]
