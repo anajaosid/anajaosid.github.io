@@ -23,5 +23,17 @@
         "3A:A3:42:66:6B:02:0B:5F:07:23:2F:BA:60:FD:7F:20:A8:F4:01:87:D1:C7:8A:BD:3F:E3:BC:1B:37:8F:BE:FF"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.anajaosidhaybu.twa",
+      "sha256_cert_fingerprints": [
+        "4D:A4:81:EF:CE:6C:0B:18:E1:2D:A8:5E:BA:5F:EA:AC:DE:2A:E1:39:CE:53:96:17:F5:E0:24:F0:C6:51:6F:23"
+      ]
+    }
   }
 ]
